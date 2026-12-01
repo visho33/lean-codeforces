@@ -1,0 +1,11 @@
+name = "practice"
+defaultTargets = ["main"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.32.0"
+
+[[lean_lib]]
+name = "main"
+globs = ["main", "problems.+"]

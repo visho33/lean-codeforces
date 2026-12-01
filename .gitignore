@@ -1,0 +1,7 @@
+/.lake/
+/.agents/
+/.codex/
+/.aws/
+*.olean
+*.ilean
+*.zip
